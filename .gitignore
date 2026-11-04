@@ -1,0 +1,16 @@
+# Betriebssystem
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# Editoren
+.vscode/
+.idea/
+*.code-workspace
+
+# Arduino: Build-Artefakte landen normalerweise in AppData, aber falls
+# jemand mit --build-path in den Projektordner baut:
+build/
+*.hex
+*.elf
+*.eep
