@@ -1,0 +1,134 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 560" width="900" height="560"
+     role="img" aria-label="Signalverdrahtung: SCK, MOSI, DC und RES laufen als gemeinsame Leitungen vom Arduino Mega zu allen Modulen. RC522 und jedes der drei Displays bekommen zusaetzlich eigene Leitungen.">
+
+  <rect x="0" y="0" width="900" height="560" fill="#fbfcfd"/>
+
+  <defs>
+    <marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#0969da"/>
+    </marker>
+    <marker id="ap" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#8250df"/>
+    </marker>
+  </defs>
+
+  <g font-family="'Segoe UI', system-ui, sans-serif" fill="#1f2328">
+
+    <text x="20" y="34" font-size="19" font-weight="600">Signalverdrahtung</text>
+    <text x="20" y="52" font-size="12.5" fill="#656d76">Slot-Automat · Arduino Mega 2560, RC522 und drei ST7735-Displays</text>
+
+    <!-- ============================================== gemeinsame Leitungen -->
+    <g stroke="#0969da" stroke-width="2.6" fill="none" stroke-linecap="round">
+      <path d="M170 110 H880"/>
+      <path d="M170 135 H880"/>
+      <path d="M170 160 H880"/>
+      <path d="M170 185 H880"/>
+    </g>
+
+    <g font-family="ui-monospace, Consolas, monospace" font-size="11.5" font-weight="600" fill="#0969da">
+      <text x="180" y="103">52 · SCK</text>
+      <text x="180" y="128">51 · MOSI</text>
+      <text x="180" y="153">40 · DC</text>
+      <text x="180" y="178">41 · RES</text>
+    </g>
+
+    <!-- Abgriffe nach unten: RC522 nimmt nur SCK und MOSI -->
+    <g stroke="#0969da" stroke-width="2.2" fill="none" marker-end="url(#ab)">
+      <path d="M290 110 V250"/>
+      <path d="M350 135 V250"/>
+
+      <path d="M440 110 V250"/>
+      <path d="M465 135 V250"/>
+      <path d="M490 160 V250"/>
+      <path d="M515 185 V250"/>
+
+      <path d="M600 110 V250"/>
+      <path d="M625 135 V250"/>
+      <path d="M650 160 V250"/>
+      <path d="M675 185 V250"/>
+
+      <path d="M760 110 V250"/>
+      <path d="M785 135 V250"/>
+      <path d="M810 160 V250"/>
+      <path d="M835 185 V250"/>
+    </g>
+
+    <g fill="#0969da">
+      <circle cx="290" cy="110" r="4"/><circle cx="350" cy="135" r="4"/>
+      <circle cx="440" cy="110" r="4"/><circle cx="465" cy="135" r="4"/>
+      <circle cx="490" cy="160" r="4"/><circle cx="515" cy="185" r="4"/>
+      <circle cx="600" cy="110" r="4"/><circle cx="625" cy="135" r="4"/>
+      <circle cx="650" cy="160" r="4"/><circle cx="675" cy="185" r="4"/>
+      <circle cx="760" cy="110" r="4"/><circle cx="785" cy="135" r="4"/>
+      <circle cx="810" cy="160" r="4"/><circle cx="835" cy="185" r="4"/>
+    </g>
+
+    <!-- ================================================= eigene Leitungen -->
+    <g stroke="#8250df" stroke-width="2.2" fill="none" stroke-linejoin="round" marker-end="url(#ap)">
+      <path d="M170 254 H222 V400 H280 V365"/>
+      <path d="M170 279 H214 V420 H325 V365"/>
+      <path d="M170 304 H206 V440 H370 V365"/>
+      <path d="M170 334 H198 V460 H490 V365"/>
+      <path d="M170 359 H190 V480 H650 V365"/>
+      <path d="M170 384 H182 V500 H810 V365"/>
+    </g>
+
+    <g font-family="ui-monospace, Consolas, monospace" font-size="10" font-weight="600" fill="#8250df" text-anchor="end">
+      <text x="276" y="394">50 MISO</text>
+      <text x="321" y="414">53 SDA</text>
+      <text x="366" y="434">5 RST</text>
+      <text x="486" y="454">42 CS links</text>
+      <text x="646" y="474">43 CS mitte</text>
+      <text x="806" y="494">44 CS rechts</text>
+    </g>
+
+    <!-- =========================================================== Module -->
+    <rect x="20" y="60" width="150" height="380" rx="6" fill="#ffffff" stroke="#1f2328" stroke-width="1.8"/>
+    <text x="95" y="86" font-size="13.5" font-weight="600" text-anchor="middle">Arduino Mega</text>
+    <text x="95" y="102" font-size="11.5" fill="#656d76" text-anchor="middle">2560</text>
+
+    <g font-family="ui-monospace, Consolas, monospace" font-size="11.5" font-weight="600" text-anchor="end">
+      <text x="162" y="114">52</text>
+      <text x="162" y="139">51</text>
+      <text x="162" y="164">40</text>
+      <text x="162" y="189">41</text>
+      <text x="162" y="258">50</text>
+      <text x="162" y="283">53</text>
+      <text x="162" y="308">5</text>
+      <text x="162" y="338">42</text>
+      <text x="162" y="363">43</text>
+      <text x="162" y="388">44</text>
+    </g>
+
+    <rect x="250" y="250" width="150" height="115" rx="5" fill="#ffffff" stroke="#1f2328" stroke-width="1.8"/>
+    <text x="325" y="300" font-size="14" font-weight="600" text-anchor="middle">RC522</text>
+    <text x="325" y="320" font-size="11.5" fill="#656d76" text-anchor="middle">Kartenleser</text>
+
+    <rect x="420" y="250" width="150" height="115" rx="5" fill="#ffffff" stroke="#1f2328" stroke-width="1.8"/>
+    <text x="495" y="296" font-size="13.5" font-weight="600" text-anchor="middle">Display links</text>
+    <text x="495" y="316" font-size="11.5" fill="#656d76" text-anchor="middle">ST7735</text>
+
+    <rect x="580" y="250" width="150" height="115" rx="5" fill="#ffffff" stroke="#1f2328" stroke-width="1.8"/>
+    <text x="655" y="296" font-size="13.5" font-weight="600" text-anchor="middle">Display mitte</text>
+    <text x="655" y="316" font-size="11.5" fill="#656d76" text-anchor="middle">ST7735</text>
+
+    <rect x="740" y="250" width="150" height="115" rx="5" fill="#ffffff" stroke="#1f2328" stroke-width="1.8"/>
+    <text x="815" y="296" font-size="13.5" font-weight="600" text-anchor="middle">Display rechts</text>
+    <text x="815" y="316" font-size="11.5" fill="#656d76" text-anchor="middle">ST7735</text>
+
+    <!-- ========================================================== Legende -->
+    <g font-size="11.5">
+      <rect x="20" y="518" width="24" height="3" rx="1.5" fill="#0969da"/>
+      <text x="52" y="525" fill="#656d76">gemeinsam für alle Module</text>
+
+      <rect x="230" y="518" width="24" height="3" rx="1.5" fill="#8250df"/>
+      <text x="262" y="525" fill="#656d76">nur für dieses eine Modul</text>
+
+      <circle cx="446" cy="519" r="4" fill="#0969da"/>
+      <text x="458" y="525" fill="#656d76">verbunden · Kreuzung ohne Punkt = keine Verbindung</text>
+    </g>
+
+    <text x="20" y="548" font-size="11.5" fill="#656d76">VCC, GND und BLK liegen bei allen Modulen an der gemeinsamen 3,3-V-Versorgung und sind hier nicht gezeichnet.</text>
+
+  </g>
+</svg>
