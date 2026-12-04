@@ -153,6 +153,9 @@ void drawSieben(Adafruit_ST7735 &tft, int16_t cx, int16_t cy) {
 
 void drawZitrone(Adafruit_ST7735 &tft, int16_t cx, int16_t cy) {
   tft.fillRoundRect(cx - 34, cy - 20, 68, 40, 20, ST77XX_YELLOW);
+  tft.fillTriangle(cx - 32, cy - 6, cx - 32, cy + 6, cx - 43, cy, ST77XX_YELLOW);
+  tft.fillTriangle(cx + 32, cy - 6, cx + 32, cy + 6, cx + 43, cy, ST77XX_YELLOW);
+  tft.fillTriangle(cx + 39, cy - 4, cx + 58, cy - 18, cx + 46, cy + 1, ST77XX_GREEN);
 }
 
 void drawOrange(Adafruit_ST7735 &tft, int16_t cx, int16_t cy) {
