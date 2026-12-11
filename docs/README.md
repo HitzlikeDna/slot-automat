@@ -27,6 +27,7 @@ Displays und Leser laufen mit 3,3V. Der 3V3 Pin vom Mega liefert dafür zu wenig
 - `arduino/spin_test`: Knopf drücken, drei Zahlen würfeln, drei gleiche gewinnen
 - `arduino/spin_sprites`: wie spin_test, nur mit Symbolen (Sonne, Kirsche, Sieben, Zitrone, Orange, Kleeblatt)
 - `arduino/display_test`: testet ein einzelnes Display
+- `arduino/spin_rfid`: Lesen der RFID Karten Values
 
 ## Bibliotheken
 
