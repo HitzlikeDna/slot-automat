@@ -1,6 +1,6 @@
 # Slot-Automat
 
-Ein kleiner Spielautomat mit einem Arduino Mega 2560. Drei TFT-Displays sind die Walzen, gedreht wird per Knopfdruck. Ein RC522 RFID-Leser ist schon mit verkabelt, wird in den Sketches aber noch nicht benutzt.
+Ein kleiner Spielautomat mit einem Arduino Mega 2560. Drei TFT-Displays sind die Walzen, gedreht wird per Knopfdruck. Über einen RC522 RFID-Leser meldet man sich mit einer Karte an und spielt mit deren Guthaben.
 
 ## Hardware
 
@@ -28,6 +28,7 @@ Displays und Leser laufen mit 3,3V. Der 3V3 Pin vom Mega liefert dafür zu wenig
 - `arduino/spin_sprites`: wie spin_test, nur mit Symbolen (Sonne, Kirsche, Sieben, Zitrone, Orange, Kleeblatt)
 - `arduino/display_test`: testet ein einzelnes Display
 - `arduino/spin_rfid`: Lesen der RFID Karten Values
+- `arduino/spin_karte`: spielen mit Karte, jede Karte startet mit 100000 Credits, ein Dreh kostet 500, ein Gewinn bringt das Dreifache. Das Guthaben bleibt im EEPROM gespeichert, gespielt wird nur, solange die Karte aufliegt
 
 ## Bibliotheken
 
